@@ -11,7 +11,7 @@ app.use(express.static(path.join(__dirname, 'views/planetas')));
 app.use(express.static(path.join(__dirname, 'views/img')));
 app.use(express.static(path.join(__dirname, 'views/css')));
 
-
+app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'ejs');
 
 // Ruta dinámica para manejar /planetas/:planet

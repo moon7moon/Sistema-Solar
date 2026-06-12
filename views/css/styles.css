@@ -1,0 +1,77 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #FFF7F0;
+    margin: 0;
+    padding: 0;
+    color: #5A5A5A;
+}
+
+/* Encabezado */
+header {
+    background-color: #CDE7F0;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #4F6D7A;
+    margin: 0;
+}
+
+/* Menú */
+nav {
+    background-color: #F8D7DA;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: #5A5A5A;
+    background-color: #E2F0CB;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 20px;
+    display: inline-block;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+nav a:hover {
+    background-color: #D6CDEA;
+    color: white;
+}
+
+/* Contenido */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Imágenes */
+img {
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+/* Tarjetas */
+.card {
+    background-color: #FDF0D5;
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 15px;
+}
+
+/* Pie de página */
+footer {
+    background-color: #CDE7F0;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+\n/* Compatibilidad con tu header menu */\nheader #menu { padding: 0; list-style: none; margin: 0; }\nheader #menu li { display: inline-block; margin: 5px; }\nheader #menu a { text-decoration: none; color: #5A5A5A; background-color: #E2F0CB; padding: 10px 18px; border-radius: 20px; display: inline-block; transition: 0.3s; font-weight: bold; }\nheader #menu a:hover { background-color: #D6CDEA; color: white; }
